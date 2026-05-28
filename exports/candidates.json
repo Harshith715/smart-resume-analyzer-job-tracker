@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "Harshit",
+        "email": "harshit@gmail.com",
+        "phone": "7995122263",
+        "skills": "Python,SQL,Data Analysis",
+        "education": "B.Tech in Computer Science"
+    },
+    {
+        "id": 2,
+        "name": "ALLA HARSHITH VARDHAN   ",
+        "email": "harshithalla234@gmail.com",
+        "phone": "7995122263",
+        "skills": "Python, Java, SQL, React, HTML, CSS, JavaScript, SQLite",
+        "education": "B.Tech"
+    }
+]
